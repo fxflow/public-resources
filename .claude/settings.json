@@ -1,0 +1,17 @@
+{
+  "extraKnownMarketplaces": {
+    "fxflow-ai-skills": {
+      "source": {
+        "source": "github",
+        "repo": "fxflow/fxflow-ai-skills",
+        "ref": "stable"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "fxflow-platform@fxflow-ai-skills": true,
+    "fxflow-org@fxflow-ai-skills": true,
+    "fxflow-core@fxflow-ai-skills": true
+  }
+}
